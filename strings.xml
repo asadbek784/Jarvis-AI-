@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JARVIS AI</string>
+    <string name="app_description">Sun\'iy intellekt yordamchisi</string>
+    <string name="btn_listen">Tinglash</string>
+    <string name="btn_stop">To\'xtatish</string>
+    <string name="status_ready">JARVIS tayyor</string>
+    <string name="status_listening">Tinglayapman...</string>
+    <string name="status_thinking">Fikrlamoqda...</string>
+    <string name="error_no_permission">Ruxsat berilmagan!</string>
+    <string name="error_no_network">Internet yo\'q!</string>
+    <string name="settings_saved">Sozlamalar saqlandi</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#00E5FF</color>
+    <color name="primary_dark">#0097A7</color>
+    <color name="accent">#FF6E40</color>
+    <color name="background">#0A0A1A</color>
+    <color name="surface">#0D0D2B</color>
+    <color name="surface_light">#1A1A3A</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="text_hint">#555555</color>
+    <color name="user_message">#00E5FF</color>
+    <color name="jarvis_message">#FFFFFF</color>
+    <color name="error">#FF5252</color>
+    <color name="success">#69F0AE</color>
+</resources>
